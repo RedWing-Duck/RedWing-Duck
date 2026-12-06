@@ -14,7 +14,7 @@ The verification code, simulations, and figures live in [Bounded-Failure-Window]
 
 ## Also building
 
-- **EQtxt**, a free and open-source text processor where math comes first, because math is too hard to type in a chat box.
+- **[EQtxt](https://github.com/RedWing-Duck/eqtxt)**, a free and open-source text processor where math comes first, because math is too hard to type in a chat box.
 - **Retroment Gaming**, my indie game studio, and the procedural games I am building with the same bounded-window thinking.
 - The same failure-set method, applied to galaxy rotation curves.
 
