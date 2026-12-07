@@ -1,21 +1,27 @@
 # John Holder
 
-Independent math researcher based in Florida, USA. I take equations apart to find where estimates fail.
+Independent researcher in Melrose, Florida. Eleven years in IT before this.
 
-## The thesis
+I take equations apart term by term: first a Kalman filter, then a galaxy. Underneath all of it is one question: how precise can you actually be?
 
-*Shape Classification of Failure-Sets in Stationary Linear Filters* (Zenodo, 2026). For a scalar Kalman filter held to a fixed error-variance tolerance, the set of parameters where it fails takes one of four shapes as you sweep an operating parameter: threshold, bounded window, two rays, or mixed. A window, two rays, or a mixed shape certifies a miscalibrated filter. An optimal filter can never produce them.
+## Where things stand
 
-The verification code, simulations, and figures live in [Bounded-Failure-Window](https://github.com/RedWing-Duck/Bounded-Failure-Window), pre-registered and reproducible.
+- **EQtxt — v0.1.1, released.** A free and open-source text editor where math comes first, because math is too hard to type in a chat box. [Product page](https://redwing-duck.github.io/eqtxt/) · [Repo](https://github.com/RedWing-Duck/eqtxt)
+- **Retroment Gaming — founding.** My indie game & software company: offline-first, sharable games where the algorithm is the asset. [Play the game](https://redwing-duck.github.io/Framework-V2/big-footprint.html), a finished Bigfoot demo, playable in the browser.
+- **Galaxy rotation — Final-Draft-3, parked by choice.** 72 pages, 138 tests, and the results stand as published. The same failure-set method, pointed at galaxy rotation curves.
+- **Kalman failure-set thesis — outreach, my move.** Follow-ups are out to the researchers whose work it builds on. Lemma 7.6a is the crux, and I sent it to the people best placed to break it.
+
+## The research
+
+My thesis mapped the failure-set shapes in stationary linear Kalman filters: for a scalar filter held to a fixed error-variance tolerance, the set of parameters where it fails takes one of four shapes — threshold, bounded window, two rays, or mixed — and a window, two-rays, or mixed shape certifies a miscalibrated filter. The classification, applied to published filters, lives in [KF-Classification-Application](https://github.com/RedWing-Duck/KF-Classification-Application) with its [showcase page](https://redwing-duck.github.io/KF-Classification-Application/showcase/). Verification code and figures: [Bounded-Failure-Window](https://github.com/RedWing-Duck/Bounded-Failure-Window).
 
 - Thesis: https://doi.org/10.5281/zenodo.23439074
 - ORCID: https://orcid.org/0009-0005-9420-8930
+
+## Find me
+
 - Site: https://redwing-duck.github.io
-
-## Also building
-
-- **[EQtxt](https://github.com/RedWing-Duck/eqtxt)**, a free and open-source text processor where math comes first, because math is too hard to type in a chat box.
-- **Retroment Gaming**, my indie game studio, and the procedural games I am building with the same bounded-window thinking.
-- The same failure-set method, applied to galaxy rotation curves.
-
-Eleven years in IT support before this. I post on X as [@RedWingedDuck](https://x.com/RedWingedDuck).
+- Blog, From the Duck Blind: https://redwingduck.bearblog.dev
+- X: [@RedWingedDuck](https://x.com/RedWingedDuck)
+- LinkedIn: https://www.linkedin.com/in/johnholder46
+- Support the work: https://ko-fi.com/redwingedduck
