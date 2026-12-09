@@ -6,7 +6,7 @@ I take equations apart term by term: first a Kalman filter, then a galaxy. Under
 
 ## Where things stand
 
-- **EQtxt — v0.1.1, released.** A free and open-source text editor where math comes first, because math is too hard to type in a chat box. [Product page](https://redwing-duck.github.io/eqtxt/) · [Repo](https://github.com/RedWing-Duck/eqtxt)
+- **EQtxt — v0.2.1, released.** A free and open-source text editor where math comes first, because math is too hard to type in a chat box. [Product page](https://redwing-duck.github.io/eqtxt/) · [Repo](https://github.com/RedWing-Duck/eqtxt)
 - **Retroment Gaming — founding.** My indie game & software company: offline-first, sharable games where the algorithm is the asset. [Play the game](https://redwing-duck.github.io/Framework-V2/big-footprint.html), a finished Bigfoot demo, playable in the browser.
 - **Galaxy rotation — Final-Draft-3, parked by choice.** 72 pages, 138 tests, and the results stand as published. The same failure-set method, pointed at galaxy rotation curves.
 - **Kalman failure-set thesis — outreach, my move.** Follow-ups are out to the researchers whose work it builds on. Lemma 7.6a is the crux, and I sent it to the people best placed to break it.
