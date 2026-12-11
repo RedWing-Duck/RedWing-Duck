@@ -25,4 +25,6 @@ My thesis mapped the failure-set shapes in stationary linear Kalman filters: for
 - Blog, From the Duck Blind: https://redwingduck.bearblog.dev
 - X: [@RedWingedDuck](https://x.com/RedWingedDuck)
 - LinkedIn: https://www.linkedin.com/in/johnholder46
+- Threads: [@reddwingduck](https://www.threads.com/@reddwingduck)
+- Instagram: [@reddwingduck](https://www.instagram.com/reddwingduck/)
 - Support the work: https://ko-fi.com/redwingedduck
